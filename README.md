@@ -87,7 +87,7 @@ public/images/        Hero and product photos
 
 The project is a static export, so it works on any static host.
 
-**Netlify**
+**Vercel**
 
 - Build command: `npm run build`
 - Publish directory: `out`
